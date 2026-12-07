@@ -24,7 +24,7 @@
         "symfony/http-client": "8.1.*",
         "symfony/intl": "8.2.*",
         "symfony/mailer": "8.1.*",
-        "symfony/mime": "8.1.*",
+        "symfony/mime": "8.2.*",
         "symfony/monolog-bundle": "^3.0|^4.0",
         "symfony/notifier": "8.1.*",
         "symfony/process": "8.2.*",
