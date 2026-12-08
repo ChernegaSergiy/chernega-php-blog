@@ -4,6 +4,7 @@
 
 [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v2/monitor/255i1.svg)](https://uptime.betterstack.com/?utm_source=status_badge)
 [![Docker Image CI](https://github.com/ChernegaSergiy/chernega-php-blog/actions/workflows/docker-image.yml/badge.svg)](https://github.com/ChernegaSergiy/chernega-php-blog/actions/workflows/docker-image.yml)
+[![License: CSSM Unlimited License v2.0](https://img.shields.io/badge/License-CSSM%20Unlimited%20License%20v2.0-blue.svg?logo=opensourceinitiative)](LICENSE)
 
 This directory contains the full PHP codebase powering **chernega.eu.org**, built around Twig templates. The code base powers a markdown-backed blog with SQLite persistence, auxiliary tools, and a minimalist terminal-inspired UI.
 
