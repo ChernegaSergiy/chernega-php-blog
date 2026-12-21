@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "554569a22d5b5f5510da77de0129b528",
+    "content-hash": "520ef4ac8d0e84eed73e0cf68e1995e2",
     "packages": [
         {
             "name": "dflydev/dot-access-data",
@@ -7525,26 +7525,31 @@
         },
         {
             "name": "symfony/web-link",
-            "version": "v8.1.0",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/web-link.git",
-                "reference": "87ca04297acf837a1de25d3f6c31b9551235dcbd"
+                "reference": "5a8a847d3f86ef695a46d10d3591c9eb0ba35dde"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/web-link/zipball/87ca04297acf837a1de25d3f6c31b9551235dcbd",
-                "reference": "87ca04297acf837a1de25d3f6c31b9551235dcbd",
+                "url": "https://api.github.com/repos/symfony/web-link/zipball/5a8a847d3f86ef695a46d10d3591c9eb0ba35dde",
+                "reference": "5a8a847d3f86ef695a46d10d3591c9eb0ba35dde",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "psr/link": "^1.1|^2.0"
             },
+            "conflict": {
+                "symfony/dependency-injection": "<8.1"
+            },
             "provide": {
                 "psr/link-implementation": "1.0|2.0"
             },
             "require-dev": {
+                "symfony/config": "^7.4|^8.0",
+                "symfony/dependency-injection": "^8.1",
                 "symfony/http-kernel": "^7.4|^8.0"
             },
             "type": "library",
@@ -7577,6 +7582,7 @@
                 "http",
                 "http2",
                 "link",
+                "linkset",
                 "performance",
                 "prefetch",
                 "preload",
@@ -7585,7 +7591,7 @@
                 "push"
             ],
             "support": {
-                "source": "https://github.com/symfony/web-link/tree/v8.1.0"
+                "source": "https://github.com/symfony/web-link/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -7605,7 +7611,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-29T05:06:50+00:00"
+            "time": "2026-12-16T07:52:44+00:00"
         },
         {
             "name": "symfony/yaml",
